@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Markly — Privacy Policy</title>
+<style>
+  :root{
+    --navy:#10466E; --navy-deep:#0B3352; --coral:#F0603C;
+    --ink:#182631; --bg:#F5F7FA; --line:#E3E9F0; --muted:#576875;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased}
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:56px 20px 64px}
+  .hero .wrap{max-width:860px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em;font-size:15px;opacity:.9}
+  .dot{width:26px;height:26px;border-radius:8px;background:var(--coral);display:inline-block}
+  h1{font-size:36px;line-height:1.2;margin:18px 0 8px;letter-spacing:-.02em}
+  .meta{font-size:14px;opacity:.8;margin:0}
+  .nav{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+  .nav a{color:#fff;text-decoration:none;font-size:14px;padding:7px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px}
+  main{max-width:860px;margin:-36px auto 0;padding:0 20px 80px}
+  .card{background:#fff;border-radius:18px;padding:32px 36px;box-shadow:0 2px 10px rgba(16,70,110,.07);margin-bottom:22px;border:1px solid var(--line)}
+  h2{font-size:21px;margin:0 0 12px;color:var(--navy)}
+  h3{font-size:16px;margin:22px 0 6px}
+  p,li{font-size:15px;color:#2C3E4B}
+  ul{padding-left:20px;margin:8px 0}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral);font-weight:700;margin-bottom:8px}
+  .call{background:#F3F7FB;border-left:3px solid var(--coral);border-radius:8px;padding:14px 18px;font-size:15px;margin:0 0 18px}
+  code{background:#EEF3F8;border-radius:5px;padding:1px 6px;font-size:13px}
+  a{color:var(--navy)}
+  footer{max-width:860px;margin:0 auto;padding:0 20px 60px;color:var(--muted);font-size:13px}
+  hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+  @media (max-width:600px){h1{font-size:28px}.card{padding:24px 20px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand"><span class="dot"></span>MARKLY</div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective and last updated: 23 November 2026</p>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="#zh">中文</a>
+    <a href="#zht">繁體</a>
+    <a href="#ja">日本語</a>
+    <a href="#ko">한국어</a>
+  </nav>
+</div></div>
+
+<main>
+<div class="card">
+  <span class="tag">English</span>
+  <div class="call"><strong>The short version:</strong> Markly is a fully local app. There is no account, no server, no analytics, no advertising and no tracking SDK. Everything you type, photograph or grade stays in the app's own storage on your device.</div>
+
+  <h2>1. What we collect</h2>
+  <p><strong>Nothing.</strong> Markly does not collect, transmit or sell any personal information. The developer receives no data about you, your students or your classes. The app makes no network requests of its own.</p>
+
+  <h2>2. What you store, and where it lives</h2>
+  <p>Your classes, student records, grades, exams, participation scores, attendance, timetable, period alarms, photos and contact details are written to Markly's private container on this device (files under <code>Application Support/Markly</code>). They are protected by iOS app sandboxing and by your device passcode / Face ID.</p>
+  <p>The developer cannot read this data. Only you can, on your own device.</p>
+
+  <h2>3. Optional backup to your own iCloud Drive</h2>
+  <p>Backup is <strong>off until you turn it on</strong>. If you do, you choose a folder with the system Files picker — typically a folder inside iCloud Drive. Markly then writes a JSON snapshot and copies of student photos into <em>that folder you picked</em>. From that moment those files are ordinary documents in your iCloud Drive: Apple stores and syncs them under your Apple ID, subject to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Markly has no access to them beyond the folder you granted, and does not upload anything anywhere else.</p>
+
+  <h2>4. Device permissions and why they are requested</h2>
+  <ul>
+    <li><strong>Calendar (EventKit)</strong> — only when you tap “Add periods to Calendar”. Writes weekly repeating events for your timetable with a 10-minute reminder. Markly does not scan or upload your existing calendar.</li>
+    <li><strong>Notifications / alarms</strong> — to alert you when a period starts and to register class alarms.</li>
+    <li><strong>Camera</strong> — only when you take a student photo. Photos are stored inside the app, never written back to the Photos library.</li>
+    <li><strong>Photo library</strong> — only when you pick a photo instead of taking one.</li>
+  </ul>
+  <p>You can revoke any permission in iOS Settings → Markly at any time; the app keeps working, minus that feature.</p>
+
+  <h2>5. Student and guardian contact details</h2>
+  <p>Student email addresses, guardian names, emails and phone numbers are optional fields you type yourself. They are stored only on your device, are used only to show and copy them, and are <strong>never</strong> transmitted. Markly contains no mail composer and no mailbox: it cannot send email on your behalf.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>Markly is a tool for teachers and is not directed to children. Because nothing leaves the device, student information entered by a teacher is never processed by the developer or any third party.</p>
+
+  <h2>7. Third parties</h2>
+  <p>No advertising networks, no analytics, no crash-reporting SDKs, no social login, no in-app purchase processor beyond Apple's own StoreKit (the app currently has no purchases at all). Apple may provide the developer with aggregate, anonymised App Store statistics (downloads, crashes) as described in App Store Connect; that data contains no personal information about you.</p>
+
+  <h2>8. Retention and deletion</h2>
+  <p>Data stays until you delete it: remove a class/student in the app, or delete the app (iOS Settings → General → iPhone Storage → Markly → Delete App). Deleting the app erases its container. Backup copies you created remain in your own iCloud Drive folder until you delete them there.</p>
+
+  <h2>9. Your rights</h2>
+  <p>Because the developer holds no personal data about you, there is nothing for us to export, correct or erase on request — you already control all of it locally. For data held by Apple in iCloud, use Apple's <a href="https://privacy.apple.com/">privacy portal</a>.</p>
+
+  <h2>10. Changes</h2>
+  <p>If a future version adds a feature that requires sending data off the device, this policy will be updated before that feature ships, and the change will be described in the App Store release notes.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:1132387609@qq.com?subject=Markly%20privacy">1132387609@qq.com</a></p>
+</div>
+
+<hr>
+
+<div class="card" id="zh">
+  <span class="tag">简体中文</span>
+  <div class="call"><strong>一句话：</strong>Markly 是纯本地应用。没有账号、没有服务器、没有统计、没有广告、没有追踪 SDK。你输入、拍摄、打分的所有内容都留在本机的应用沙盒里。</div>
+
+  <h2>1. 我们收集什么</h2>
+  <p><strong>什么都不收集。</strong>不上传、不出售任何个人信息，开发者拿不到关于你、你的学生或你的班级的任何数据。应用自身不发起任何网络请求。</p>
+
+  <h2>2. 你存了什么，存在哪里</h2>
+  <p>班级、学生档案、成绩、考试、参与分、考勤、课表、课时闹钟、照片、联系方式，全部写入本机的 Markly 私有容器（<code>Application Support/Markly</code> 下），受 iOS 沙盒与设备密码 / Face ID 保护。开发者读不到这些数据，只有你自己能在自己的设备上打开。</p>
+
+  <h2>3. 可选的 iCloud 云盘备份</h2>
+  <p>备份默认<strong>关闭</strong>，需要你主动开启。开启时你用系统“文件”选择器挑一个文件夹（通常是 iCloud 云盘里的某个文件夹），Markly 就把 JSON 快照和学生照片副本写进<em>你选的那个文件夹</em>。从此这些文件就是你 iCloud 云盘里的普通文档，由 Apple 按你的 Apple ID 存储与同步，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。除你授权的文件夹外，Markly 访问不到任何其他位置，也不会往别处上传。</p>
+
+  <h2>4. 系统权限及用途</h2>
+  <ul>
+    <li><strong>日历（EventKit）</strong>——只在你点“把课表加入日历”时使用，按课表写每周重复事件并带提前 10 分钟提醒；不会扫描或上传你已有的日历。</li>
+    <li><strong>通知 / 闹钟</strong>——在上课时间提醒你，并注册课时闹钟。</li>
+    <li><strong>相机</strong>——只在你拍学生照片时使用；照片存进应用内部，不写回系统相册。</li>
+    <li><strong>相册</strong>——只在你选择“从相册选取”时使用。</li>
+  </ul>
+  <p>随时可在 iOS 设置 → Markly 里关闭任一权限，应用仍可用，只是少了对应功能。</p>
+
+  <h2>5. 学生与家长联系方式</h2>
+  <p>学生邮箱、家长姓名 / 邮箱 / 电话都是你自己填写的可选字段，只存在本机，只用于显示和复制，<strong>绝不</strong>对外传输。应用内没有写信界面，也没有信箱，不会替你发信。</p>
+
+  <h2>6. 未成年人</h2>
+  <p>Markly 面向教师，不面向儿童。由于数据不离开设备，教师录入的学生信息不会被开发者或任何第三方处理。</p>
+
+  <h2>7. 第三方</h2>
+  <p>没有广告网络、没有统计分析、没有崩溃上报 SDK、没有第三方登录；除 Apple 自身的 StoreKit 外没有支付组件（当前版本没有任何内购）。Apple 可能按 App Store Connect 的规则向开发者提供聚合、匿名的商店统计（下载量、崩溃），其中不含你的个人信息。</p>
+
+  <h2>8. 保留与删除</h2>
+  <p>数据一直保留到你删除：在应用里删班级 / 删学生，或直接删除应用（iOS 设置 → 通用 → iPhone 储存空间 → Markly → 删除 App），删除应用即清空其容器。你自己创建的备份副本会留在你的 iCloud 云盘文件夹里，直到你在那里删除。</p>
+
+  <h2>9. 你的权利</h2>
+  <p>开发者不持有你的任何个人数据，因此没有可供导出、更正或删除的副本——数据本来就在你手上。iCloud 中由 Apple 保管的数据请使用 Apple 的<a href="https://privacy.apple.com/">隐私门户</a>。</p>
+
+  <h2>10. 政策变更</h2>
+  <p>若未来版本新增需要把数据送出设备的功能，本政策会在该功能上线前更新，并在 App Store 版本说明中写明。</p>
+
+  <h2>11. 联系方式</h2>
+  <p>关于本政策的问题：<a href="mailto:1132387609@qq.com?subject=Markly%20隐私">1132387609@qq.com</a></p>
+</div>
+
+<div class="card" id="zht">
+  <span class="tag">繁體中文</span>
+  <div class="call"><strong>一句話：</strong>Markly 是純本機應用。沒有帳號、沒有伺服器、沒有統計、沒有廣告、沒有追蹤 SDK。你輸入、拍攝、評分的所有內容都留在本機的應用沙盒裡。</div>
+
+  <h2>1. 我們蒐集什麼</h2>
+  <p><strong>什麼都不蒐集。</strong>不上傳、不出售任何個人資訊，開發者拿不到關於你、你的學生或你的班級的任何資料。應用程式本身不發起任何網路請求。</p>
+
+  <h2>2. 你存了什麼，存在哪裡</h2>
+  <p>班級、學生檔案、成績、考試、參與分、出缺席、課表、課堂鬧鐘、照片、聯絡方式，全部寫入本機的 Markly 私有容器（<code>Application Support/Markly</code> 下），受 iOS 沙盒與裝置密碼 / Face ID 保護。開發者讀不到這些資料。</p>
+
+  <h2>3. 可選的 iCloud 雲碟備份</h2>
+  <p>備份預設<strong>關閉</strong>，需你主動開啟。開啟時你用系統「檔案」選擇器挑一個資料夾（通常是 iCloud 雲碟裡的資料夾），Markly 便把 JSON 快照與學生照片副本寫進<em>你選的資料夾</em>。此後這些檔案就是你 iCloud 雲碟中的一般文件，由 Apple 依你的 Apple ID 儲存與同步，適用 <a href="https://www.apple.com/legal/privacy/">Apple 隱私政策</a>。</p>
+
+  <h2>4. 系統權限及用途</h2>
+  <ul>
+    <li><strong>行事曆（EventKit）</strong>——只在你點「將課表加入行事曆」時使用，寫入每週重複事件並附 10 分鐘前提醒。</li>
+    <li><strong>通知 / 鬧鐘</strong>——在上課時間提醒你並註冊課堂鬧鐘。</li>
+    <li><strong>相機</strong>——只在拍學生照片時使用，照片存在應用程式內部，不寫回照片圖庫。</li>
+    <li><strong>照片圖庫</strong>——只在你選擇從圖庫挑選時使用。</li>
+  </ul>
+  <p>可隨時在 iOS 設定 → Markly 關閉任一權限，應用程式仍可使用，只是少了該功能。</p>
+
+  <h2>5. 學生與家長聯絡方式</h2>
+  <p>學生電子郵件、家長姓名 / 電子郵件 / 電話皆為你自行填寫的選填欄位，只存在本機、只用於顯示與複製，<strong>絕不</strong>對外傳輸。應用程式內沒有寫信介面，也沒有信箱。</p>
+
+  <h2>6. 未成年人</h2>
+  <p>Markly 面向教師，不面向兒童。資料不離開裝置，教師輸入的學生資訊不會被開發者或任何第三方處理。</p>
+
+  <h2>7. 第三方</h2>
+  <p>沒有廣告網路、沒有分析統計、沒有當機回報 SDK、沒有第三方登入；除 Apple 的 StoreKit 外沒有支付元件（目前版本無任何內購）。</p>
+
+  <h2>8. 保留與刪除</h2>
+  <p>資料保留到你刪除：在應用程式內刪班級 / 學生，或直接刪除應用程式（iOS 設定 → 一般 → iPhone 儲存空間 → Markly → 刪除 App）。你自行建立的備份副本會留在你的 iCloud 雲碟資料夾，直到你在那裡刪除。</p>
+
+  <h2>9. 你的權利</h2>
+  <p>開發者不持有你的個人資料，因此沒有可匯出、更正或刪除的副本。iCloud 中由 Apple 保管的資料請使用 Apple 的<a href="https://privacy.apple.com/">隱私入口</a>。</p>
+
+  <h2>10. 政策變更</h2>
+  <p>若未來版本新增需把資料送出裝置的功能，本政策會在該功能上線前更新，並寫明於 App Store 版本說明。</p>
+
+  <h2>11. 聯絡方式</h2>
+  <p>關於本政策的問題：<a href="mailto:1132387609@qq.com?subject=Markly%20privacy">1132387609@qq.com</a></p>
+</div>
+
+<div class="card" id="ja">
+  <span class="tag">日本語</span>
+  <div class="call"><strong>要点：</strong>Markly は完全にローカルなアプリです。アカウントもサーバーもなく、解析・広告・トラッキング SDK もありません。入力・撮影・採点した内容はすべて端末内のアプリ領域に残ります。</div>
+
+  <h2>1. 収集する情報</h2>
+  <p><strong>何も収集しません。</strong>個人情報を送信・販売することはなく、開発者はあなたや生徒、クラスに関するデータを一切受け取りません。アプリ自身はネットワーク通信を行いません。</p>
+
+  <h2>2. 保存されるデータの場所</h2>
+  <p>クラス、生徒、成績、試験、参加点、出席、時間割、時限アラーム、写真、連絡先は、端末内の Markly 専用コンテナ（<code>Application Support/Markly</code>）に保存され、iOS のサンドボックスとパスコード / Face ID で保護されます。</p>
+
+  <h2>3. 任意の iCloud Drive バックアップ</h2>
+  <p>バックアップは<strong>初期状態ではオフ</strong>です。有効にすると、システムのファイル選択で指定したフォルダ（通常は iCloud Drive 内）に JSON スナップショットと生徒写真のコピーを書き込みます。以降それらはあなたの iCloud Drive 内の通常の書類となり、Apple があなたの Apple ID で保存・同期します（<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>が適用）。</p>
+
+  <h2>4. 端末の権限と用途</h2>
+  <ul>
+    <li><strong>カレンダー（EventKit）</strong>——「時間割をカレンダーに追加」を押したときのみ。毎週繰り返す予定と 10 分前のリマインダーを書き込みます。既存のカレンダーを読み取り・送信することはありません。</li>
+    <li><strong>通知 / アラーム</strong>——時限開始の通知とクラスアラームの登録。</li>
+    <li><strong>カメラ</strong>——生徒写真の撮影時のみ。写真はアプリ内に保存され、写真ライブラリには書き戻しません。</li>
+    <li><strong>写真ライブラリ</strong>——写真を選択したときのみ。</li>
+  </ul>
+  <p>iOS 設定 → Markly でいつでも権限を解除できます。該当機能以外は動作し続けます。</p>
+
+  <h2>5. 生徒・保護者の連絡先</h2>
+  <p>生徒のメール、保護者の氏名・メール・電話番号は任意入力で、端末内にのみ保存され、表示とコピーのために使われます。<strong>外部送信は一切行いません。</strong>メール作成画面も受信箱も存在しません。</p>
+
+  <h2>6. 子どものプライバシー</h2>
+  <p>Markly は教師向けで、子ども向けではありません。データが端末外に出ないため、教師が入力した生徒情報が開発者や第三者に処理されることはありません。</p>
+
+  <h2>7. 第三者</h2>
+  <p>広告ネットワーク、解析、クラッシュレポート SDK、ソーシャルログインはありません。Apple の StoreKit 以外の決済手段もなく、現在アプリ内課金はありません。</p>
+
+  <h2>8. 保存期間と削除</h2>
+  <p>データはあなたが削除するまで残ります。アプリ内でクラスや生徒を削除するか、アプリ自体を削除してください（iOS 設定 → 一般 → iPhone ストレージ → Markly → App を削除）。作成したバックアップは、あなたの iCloud Drive フォルダから削除するまで残ります。</p>
+
+  <h2>9. あなたの権利</h2>
+  <p>開発者は個人データを保持していないため、開示・訂正・削除の対象はありません。iCloud 上のデータについては Apple の<a href="https://privacy.apple.com/">プライバシーポータル</a>をご利用ください。</p>
+
+  <h2>10. 変更</h2>
+  <p>将来、データを端末外へ送る機能を追加する場合は、提供前に本ポリシーを更新し、App Store のリリースノートに記載します。</p>
+
+  <h2>11. 連絡先</h2>
+  <p>本ポリシーについて：<a href="mailto:1132387609@qq.com?subject=Markly%20privacy">1132387609@qq.com</a></p>
+</div>
+
+<div class="card" id="ko">
+  <span class="tag">한국어</span>
+  <div class="call"><strong>요약:</strong> Markly는 완전한 로컬 앱입니다. 계정도 서버도 없고, 분석·광고·추적 SDK도 없습니다. 입력·촬영·채점한 모든 내용은 기기 안 앱 저장 공간에 남습니다.</div>
+
+  <h2>1. 수집하는 정보</h2>
+  <p><strong>아무것도 수집하지 않습니다.</strong> 개인정보를 전송하거나 판매하지 않으며, 개발자는 사용자·학생·반에 관한 데이터를 받지 않습니다. 앱 자체는 네트워크 요청을 하지 않습니다.</p>
+
+  <h2>2. 데이터가 저장되는 위치</h2>
+  <p>반, 학생, 성적, 시험, 참여 점수, 출결, 시간표, 교시 알람, 사진, 연락처는 기기 안의 Markly 전용 컨테이너(<code>Application Support/Markly</code>)에 저장되며 iOS 샌드박스와 암호/Face ID로 보호됩니다.</p>
+
+  <h2>3. 선택적 iCloud Drive 백업</h2>
+  <p>백업은 <strong>기본적으로 꺼져</strong> 있습니다. 켜면 시스템 파일 선택기로 고른 폴더(보통 iCloud Drive 내부)에 JSON 스냅샷과 학생 사진 사본을 기록합니다. 이후 그 파일들은 사용자의 iCloud Drive 문서가 되어 Apple이 사용자의 Apple ID로 저장·동기화합니다(<a href="https://www.apple.com/legal/privacy/">Apple 개인정보 보호정책</a> 적용).</p>
+
+  <h2>4. 기기 권한과 용도</h2>
+  <ul>
+    <li><strong>캘린더(EventKit)</strong> — “시간표를 캘린더에 추가”를 누를 때만. 매주 반복 일정과 10분 전 알림을 씁니다.</li>
+    <li><strong>알림 / 알람</strong> — 교시 시작 알림과 수업 알람 등록.</li>
+    <li><strong>카메라</strong> — 학생 사진 촬영 시만. 사진은 앱 안에 저장되며 사진 보관함에 쓰지 않습니다.</li>
+    <li><strong>사진 보관함</strong> — 사진을 고를 때만.</li>
+  </ul>
+  <p>iOS 설정 → Markly에서 언제든 권한을 끌 수 있고, 앱은 해당 기능만 빼고 계속 동작합니다.</p>
+
+  <h2>5. 학생·보호자 연락처</h2>
+  <p>학생 이메일, 보호자 이름·이메일·전화번호는 직접 입력하는 선택 항목이며 기기에만 저장되어 표시·복사에 쓰입니다. <strong>외부로 전송되지 않습니다.</strong> 메일 작성 화면도 받은편지함도 없습니다.</p>
+
+  <h2>6. 아동 개인정보</h2>
+  <p>Markly는 교사용 도구로 아동을 대상으로 하지 않습니다. 데이터가 기기 밖으로 나가지 않으므로 교사가 입력한 학생 정보는 개발자나 제3자가 처리하지 않습니다.</p>
+
+  <h2>7. 제3자</h2>
+  <p>광고 네트워크, 분석, 크래시 리포팅 SDK, 소셜 로그인이 없습니다. Apple의 StoreKit 외 결제 수단도 없으며 현재 인앱 구매가 없습니다.</p>
+
+  <h2>8. 보관과 삭제</h2>
+  <p>데이터는 사용자가 지울 때까지 남습니다. 앱에서 반·학생을 지우거나 앱을 삭제하세요(iOS 설정 → 일반 → iPhone 저장 공간 → Markly → 앱 삭제). 직접 만든 백업은 해당 iCloud Drive 폴더에서 지울 때까지 남습니다.</p>
+
+  <h2>9. 사용자의 권리</h2>
+  <p>개발자가 개인정보를 보유하지 않으므로 열람·정정·삭제할 사본이 없습니다. iCloud의 데이터는 Apple <a href="https://privacy.apple.com/">개인정보 포털</a>을 이용하세요.</p>
+
+  <h2>10. 변경</h2>
+  <p>향후 기기 밖으로 데이터를 보내는 기능이 추가되면 출시 전에 본 정책을 갱신하고 App Store 릴리스 노트에 명시합니다.</p>
+
+  <h2>11. 문의</h2>
+  <p>본 정책 관련 문의: <a href="mailto:1132387609@qq.com?subject=Markly%20privacy">1132387609@qq.com</a></p>
+</div>
+</main>
+
+<footer>
+  <p>Markly · Classroom organizer for teachers · <a href="support.html">Support</a> · <a href="index.html">Home</a></p>
+</footer>
+</body>
+</html>

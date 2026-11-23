@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Markly — Support</title>
+<style>
+  :root{
+    --navy:#10466E; --navy-deep:#0B3352; --coral:#F0603C;
+    --ink:#182631; --bg:#F5F7FA; --line:#E3E9F0; --muted:#576875;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:56px 20px 64px}
+  .hero .wrap{max-width:860px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em;font-size:15px;opacity:.9}
+  .dot{width:26px;height:26px;border-radius:8px;background:var(--coral);display:inline-block}
+  h1{font-size:38px;line-height:1.2;margin:18px 0 10px;letter-spacing:-.02em}
+  .sub{font-size:17px;opacity:.85;margin:0;max-width:620px}
+  .nav{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+  .nav a{color:#fff;text-decoration:none;font-size:14px;padding:7px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px}
+  .nav a:hover{background:rgba(255,255,255,.12)}
+  main{max-width:860px;margin:-36px auto 0;padding:0 20px 80px}
+  .card{background:#fff;border-radius:18px;padding:32px 36px;box-shadow:0 2px 10px rgba(16,70,110,.07);margin-bottom:22px;border:1px solid var(--line)}
+  h2{font-size:21px;margin:0 0 12px;color:var(--navy);letter-spacing:-.01em}
+  h3{font-size:16px;margin:22px 0 6px}
+  p,li{font-size:15px;color:#2C3E4B}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:4px 0}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral);font-weight:700;margin-bottom:8px}
+  .faq{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+  .faq:first-of-type{border-top:none;padding-top:0;margin-top:0}
+  code{background:#EEF3F8;border-radius:5px;padding:1px 6px;font-size:13px}
+  a{color:var(--navy)}
+  .mail{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;padding:11px 20px;border-radius:12px;font-weight:600;font-size:15px;margin-top:8px}
+  .hint{background:#F3F7FB;border-left:3px solid var(--navy);border-radius:8px;padding:12px 16px;font-size:14px;color:var(--muted);margin:14px 0}
+  footer{max-width:860px;margin:0 auto;padding:0 20px 60px;color:var(--muted);font-size:13px}
+  hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+  @media (max-width:600px){h1{font-size:30px}.card{padding:24px 20px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand"><span class="dot"></span>MARKLY</div>
+  <h1>Support &amp; Help Center</h1>
+  <p class="sub">A classroom organizer for teachers. Everything runs on your iPhone — no account, no cloud server.</p>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="#faq">FAQ</a>
+    <a href="#zh">中文</a>
+    <a href="#zht">繁體</a>
+    <a href="#ja">日本語</a>
+    <a href="#ko">한국어</a>
+  </nav>
+</div></div>
+
+<main>
+<div class="card">
+  <span class="tag">English</span>
+  <h2 id="faq">Contact us</h2>
+  <p>Found a bug, lost a grade, or need a feature? Email us — we read every message and usually reply within two business days.</p>
+  <a class="mail" href="mailto:1132387609@qq.com?subject=Markly%20support">1132387609@qq.com</a>
+  <p style="font-size:14px;color:#576875;margin-top:14px">Please include: device model, iOS version, Markly version (Settings → About), and the steps that led to the problem. Screenshots help a lot.</p>
+
+  <div class="faq">
+    <h3>Getting started</h3>
+    <p>On first launch Markly walks you through four steps: your name, your timetable, permissions for calendar / alarms / camera, then you're in. <strong>Every step can be skipped.</strong> If you skip the name, the app calls you “Teacher”; if you skip the timetable, tap <em>Use a sample timetable</em> or add periods later in Settings → Timetable.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Where is my data? Can I move it to a new iPhone?</h3>
+    <p>Classes, students, grades, exams and attendance live in Markly's own sandbox on this device. To survive a device change, open <em>Settings → Backup</em>, pick a folder once (for example iCloud Drive → Markly), and Markly keeps writing <code>Markly-latest.json</code> plus timestamped copies every 10 minutes. On the new iPhone, open Backup and choose <em>Restore from folder</em>.</p>
+    <div class="hint">We strongly recommend turning this on. Without a backup, deleting the app deletes the data.</div>
+  </div>
+
+  <div class="faq">
+    <h3>Why don't my alarms appear in the Clock app?</h3>
+    <p>iOS does not let third-party apps write into the system Clock app's alarm list. Markly creates a local notification that repeats on your class days, and on supported devices also registers a system alarm through AlarmKit. Both fire at the period's start time with the label you choose.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Calendar events</h3>
+    <p>Settings → Device integrations → <em>Add periods to Calendar</em> writes one weekly repeating event per period into the calendar you allow, with an alarm 10 minutes before. Grant full calendar access when iOS asks; with “add-only” Markly can create events but cannot update or remove them later.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Student photos</h3>
+    <p>Photos are taken with the camera (or picked from your library) and stored inside the app, never written back to Photos. If the device has no camera — say, the Simulator — the picker falls back to the library automatically.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Picking a student, grading, exams</h3>
+    <p><em>Classroom</em> rolls a name across the class list, never repeating until everyone has had a turn, then lets you give a 1–5 participation score. <em>Exams</em> stores per-subject exams with a total score; every score you enter feeds the trend chart (solid line = class average per exam, dashed = overall average), and each student's profile shows the same curve for their own scores.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Contact details (email, phone)</h3>
+    <p>You can store a student's email and a guardian's name, email and phone. Tap any row on the contact card to copy it. Markly never sends email by itself — there is no mail composer and no mailbox.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Languages</h3>
+    <p>The interface is translated into English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Thai, Malay, French, German, Hindi, Arabic and Portuguese. Markly follows the system language; to switch, change the language in iOS Settings → General → Language &amp; Region, or add Markly under <em>Per-App Language</em>.</p>
+  </div>
+
+  <div class="faq">
+    <h3>Reporting a wrong translation</h3>
+    <p>Send us the screen name and a screenshot. Translations are corrected in the next update — teachers spot wording that no dictionary does.</p>
+  </div>
+</div>
+
+<hr>
+
+<div class="card" id="zh">
+  <span class="tag">简体中文</span>
+  <h2>支持与帮助</h2>
+  <p>遇到问题、数据丢了，或者想要某个功能，直接发邮件：<a href="mailto:1132387609@qq.com?subject=Markly%20支持">1132387609@qq.com</a>。请附上机型、iOS 版本、Markly 版本（设置 → 关于）和出错前的操作步骤，截图最有用。一般两个工作日内回复。</p>
+  <h3>第一次打开</h3>
+  <p>四步引导：姓名 → 课表 → 日历 / 闹钟 / 相机权限 → 完成。每一步都可以跳过。姓名为空时应用称你为“老师”；课表为空可点“使用示例课表”，也可以之后在设置里慢慢加。</p>
+  <h3>数据存在哪里，换手机怎么办</h3>
+  <p>班级、学生、成绩、考试、考勤都只存在这台设备上。要换机请到“设置 → 备份”，选一次文件夹（例如 iCloud 云盘里的 Markly 文件夹），应用会持续写入 <code>Markly-latest.json</code>，另外每 10 分钟留一份带时间的副本。新手机装好后在同一页选“从文件夹恢复”。<strong>强烈建议开启</strong>：没有备份，删掉应用就等于删掉数据。</p>
+  <h3>为什么闹钟没出现在“时钟”里</h3>
+  <p>iOS 不允许第三方应用往系统“时钟”的闹钟列表里写条目。Markly 用的是按上课日重复的本地通知，支持的机型上还会通过 AlarmKit 注册系统闹钟，两者都在这一节的开始时间响起，并带上你起的名字。</p>
+  <h3>日历</h3>
+  <p>“设置 → 设备集成 → 把课表加入日历”会把每一节写成一条每周重复事件，并带提前 10 分钟的提醒。请给“完整日历权限”；只给“仅添加”时能新建但改不了、删不掉。</p>
+  <h3>学生照片</h3>
+  <p>用相机拍或从相册选，照片存在应用内部，不会写回系统相册。设备没有相机（比如模拟器）时自动退回相册。</p>
+  <h3>抽选、评分、考试</h3>
+  <p>“课堂”会在名单上滚动抽人，全班都抽过一轮之前不会重复，抽中后可以打 1–5 分参与分。“考试”按科目记录每场考试的满分，录入的分数自动进折线图（实线是每场班级均分，虚线是总均分），学生档案里也有同一条曲线。</p>
+  <h3>联系方式</h3>
+  <p>可以记录学生邮箱、家长姓名 / 邮箱 / 电话，点任意一行即可复制。Markly 不会替你发邮件：应用里没有写信界面，也没有信箱。</p>
+  <h3>语言</h3>
+  <p>界面支持英文、简体中文、繁体中文、日文、韩文、泰文、马来文、法文、德文、印地文、阿拉伯文、葡萄牙文，跟随系统语言。想单独换：iOS 设置 → 通用 → 语言与地区 → 为 App 单独设置语言。</p>
+</div>
+
+<div class="card" id="zht">
+  <span class="tag">繁體中文</span>
+  <h2>支援與說明</h2>
+  <p>有問題、資料遺失或想要新功能，寫信到 <a href="mailto:1132387609@qq.com?subject=Markly%20支援">1132387609@qq.com</a>，附上機型、iOS 版本、Markly 版本與操作步驟，通常兩個工作天內回覆。</p>
+  <h3>第一次開啟</h3>
+  <p>四步引導：姓名 → 課表 → 行事曆 / 鬧鐘 / 相機權限 → 完成，每一步都能跳過。姓名留空時會稱你「老師」；課表可點「使用範例課表」，之後也能在設定裡補。</p>
+  <h3>資料存放與換機</h3>
+  <p>班級、學生、成績、考試、出缺席只存在這台裝置。換機前到「設定 → 備份」選一次資料夾（例如 iCloud 雲碟），應用會持續寫入 <code>Markly-latest.json</code> 並每 10 分鐘留一份帶時間的副本；新機在同一頁選「從資料夾回復」。<strong>強烈建議開啟</strong>。</p>
+  <h3>鬧鐘與行事曆</h3>
+  <p>iOS 不允許第三方應用寫入系統「時鐘」的鬧鐘清單，Markly 改用依上課日重複的在地通知，支援的機型再透過 AlarmKit 註冊系統鬧鐘。「設定 → 裝置整合 → 將課表加入行事曆」會寫入每週重複事件並附 10 分鐘前提醒，請授予完整行事曆權限。</p>
+  <h3>抽點與成績</h3>
+  <p>「課堂」會滾動抽人、全班一輪不重複，抽中後可給 1–5 分參與分。「考試」依科目記錄滿分，錄入的分數自動進入折線圖（實線為每場班級平均，虛線為總平均）。</p>
+  <h3>語言</h3>
+  <p>支援英文、簡體中文、繁體中文、日文、韓文、泰文、馬來文、法文、德文、印地文、阿拉伯文、葡萄牙文，跟隨系統語言，也可在 iOS 設定中為 App 單獨指定。</p>
+</div>
+
+<div class="card" id="ja">
+  <span class="tag">日本語</span>
+  <h2>サポート</h2>
+  <p>不具合、データ消失、機能のご要望は <a href="mailto:1132387609@qq.com?subject=Markly%20support">1132387609@qq.com</a> まで。機種、iOS のバージョン、Markly のバージョン（設定 → このアプリについて）、再現手順を添えてください。通常 2 営業日以内に返信します。</p>
+  <h3>はじめて起動したとき</h3>
+  <p>名前 → 時間割 → カレンダー / アラーム / カメラの権限 → 完了 の 4 ステップ。すべてスキップできます。名前を空にすると「先生」と呼ばれます。時間割は「サンプルの時間割を使う」で 3 科目が入り、あとから設定で追加もできます。</p>
+  <h3>データの保存場所と機種変更</h3>
+  <p>クラス、生徒、成績、試験、出席はすべてこの端末内に保存されます。機種変更前に「設定 → バックアップ」でフォルダを一度選ぶと（iCloud Drive など）、<code>Markly-latest.json</code> と 10 分ごとの時刻付きコピーが書き込まれます。新しい端末では同じ画面で「フォルダから復元」を選んでください。<strong>バックアップを有効にすることを強くおすすめします。</strong></p>
+  <h3>アラームが「時計」に出ない理由</h3>
+  <p>iOS ではサードパーティ製アプリがシステムの「時計」のアラーム一覧に書き込むことはできません。Markly は授業のある曜日に繰り返すローカル通知を使い、対応端末では AlarmKit 経由でシステムアラームも登録します。どちらも時限の開始時刻に、指定した名前で鳴ります。</p>
+  <h3>カレンダー・写真・成績</h3>
+  <p>「設定 → デバイス連携 → 時間割をカレンダーに追加」は各時限を毎週繰り返す予定として書き込み、10 分前のリマインダーを付けます。生徒の写真はアプリ内に保存され、写真ライブラリには書き戻されません。「授業」は名前を順に抽選して一巡するまで重複せず、1〜5 の参加点を付けられます。「試験」は科目ごとに満点を記録し、入力した点数が折れ線グラフ（実線＝各回のクラス平均、破線＝全体平均）に反映されます。</p>
+  <h3>連絡先と言語</h3>
+  <p>生徒のメール、保護者の氏名・メール・電話番号を保存でき、行をタップするとコピーできます。Markly が自動でメールを送ることはありません。表示言語は英語、簡体字・繁体字中国語、日本語、韓国語、タイ語、マレー語、フランス語、ドイツ語、ヒンディー語、アラビア語、ポルトガル語に対応し、システム言語に従います。</p>
+</div>
+
+<div class="card" id="ko">
+  <span class="tag">한국어</span>
+  <h2>지원</h2>
+  <p>오류, 데이터 손실, 기능 요청은 <a href="mailto:1132387609@qq.com?subject=Markly%20support">1132387609@qq.com</a> 으로 보내 주세요. 기기 모델, iOS 버전, Markly 버전(설정 → 앱 정보), 재현 단계를 적어 주시면 보통 2영업일 안에 답장합니다.</p>
+  <h3>처음 실행할 때</h3>
+  <p>이름 → 시간표 → 캘린더 / 알람 / 카메라 권한 → 완료, 4단계이며 모두 건너뛸 수 있습니다. 이름을 비우면 앱이 “선생님”이라고 부릅니다. 시간표는 “예시 시간표 사용”을 누르면 3개 과목이 들어가고, 나중에 설정에서 추가할 수 있습니다.</p>
+  <h3>데이터 위치와 기기 변경</h3>
+  <p>반, 학생, 성적, 시험, 출결은 모두 이 기기 안에만 저장됩니다. 기기를 바꾸기 전에 “설정 → 백업”에서 폴더를 한 번 선택하면(iCloud Drive 등) <code>Markly-latest.json</code> 과 10분마다 시간이 붙은 사본이 기록됩니다. 새 기기에서는 같은 화면에서 “폴더에서 복원”을 선택하세요. <strong>백업을 켜 두시길 강력히 권합니다.</strong></p>
+  <h3>알람이 “시계”에 보이지 않는 이유</h3>
+  <p>iOS는 서드파티 앱이 시스템 시계 앱의 알람 목록에 쓰는 것을 허용하지 않습니다. Markly는 수업 요일에 반복되는 로컬 알림을 만들고, 지원 기기에서는 AlarmKit으로 시스템 알람도 등록합니다. 둘 다 해당 교시 시작 시각에 지정한 이름으로 울립니다.</p>
+  <h3>캘린더 · 사진 · 성적</h3>
+  <p>“설정 → 기기 연동 → 시간표를 캘린더에 추가”는 각 교시를 매주 반복되는 일정으로 쓰고 10분 전 알림을 붙입니다. 학생 사진은 앱 안에 저장되며 사진 보관함으로 되돌려 쓰지 않습니다. “수업”은 이름을 돌려 뽑아 한 바퀴 전에는 겹치지 않고 1–5 참여 점수를 줄 수 있습니다. “시험”은 과목별 만점을 기록하고 입력한 점수가 추세 그래프(실선=회차별 반 평균, 점선=전체 평균)에 반영됩니다.</p>
+  <h3>연락처와 언어</h3>
+  <p>학생 이메일, 보호자 이름·이메일·전화번호를 저장하고 행을 눌러 복사할 수 있습니다. Markly가 스스로 메일을 보내지는 않습니다. 인터페이스는 영어, 중국어 간체·번체, 일본어, 한국어, 태국어, 말레이어, 프랑스어, 독일어, 힌디어, 아랍어, 포르투갈어를 지원하며 시스템 언어를 따릅니다.</p>
+</div>
+</main>
+
+<footer>
+  <p>Markly · Classroom organizer for teachers · <a href="privacy.html">Privacy Policy</a> · <a href="index.html">Home</a></p>
+</footer>
+</body>
+</html>

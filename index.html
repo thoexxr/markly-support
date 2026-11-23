@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Markly — Classroom organizer for teachers</title>
+<style>
+  :root{
+    --navy:#10466E; --navy-deep:#0B3352; --coral:#F0603C;
+    --ink:#182631; --bg:#F5F7FA; --line:#E3E9F0; --muted:#576875;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:72px 20px 84px}
+  .hero .wrap{max-width:860px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em;font-size:15px;opacity:.9}
+  .dot{width:26px;height:26px;border-radius:8px;background:var(--coral);display:inline-block}
+  h1{font-size:44px;line-height:1.15;margin:20px 0 12px;letter-spacing:-.025em}
+  .sub{font-size:18px;opacity:.86;margin:0;max-width:640px}
+  .nav{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+  .nav a{color:#fff;text-decoration:none;font-size:14px;padding:9px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px}
+  .nav a:hover{background:rgba(255,255,255,.12)}
+  main{max-width:860px;margin:-44px auto 0;padding:0 20px 80px}
+  .card{background:#fff;border-radius:18px;padding:32px 36px;box-shadow:0 2px 10px rgba(16,70,110,.07);margin-bottom:22px;border:1px solid var(--line)}
+  h2{font-size:21px;margin:0 0 12px;color:var(--navy)}
+  h3{font-size:16px;margin:18px 0 6px}
+  p,li{font-size:15px;color:#2C3E4B}
+  ul{padding-left:20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+  .tile{background:#F7FAFD;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .tile strong{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}
+  .tile span{font-size:14px;color:var(--muted)}
+  a{color:var(--navy)}
+  footer{max-width:860px;margin:0 auto;padding:0 20px 60px;color:var(--muted);font-size:13px}
+  @media (max-width:600px){h1{font-size:32px}.card{padding:24px 20px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+  <div class="brand"><span class="dot"></span>MARKLY</div>
+  <h1>Run your classroom<br>from one screen.</h1>
+  <p class="sub">Timetable, period alarms, attendance, seating-free student picker, participation scores, exams with trend charts — all on your iPhone, with no account and no cloud server.</p>
+  <nav class="nav">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+</div></div>
+
+<main>
+<div class="card">
+  <span class="tag" style="color:#F0603C;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">What it does</span>
+  <h2>Built around a real school day</h2>
+  <div class="grid">
+    <div class="tile"><strong>Timetable</strong><span>Periods with rooms, days and start times; add every period to Calendar as a weekly event.</span></div>
+    <div class="tile"><strong>Class alarms</strong><span>Local notifications plus AlarmKit alarms that ring when a period starts.</span></div>
+    <div class="tile"><strong>Attendance</strong><span>Present, late, absent — one tap per student, counted into your reports.</span></div>
+    <div class="tile"><strong>Pick a student</strong><span>Rolling picker that never repeats until the whole class has had a turn.</span></div>
+    <div class="tile"><strong>Participation</strong><span>1–5 classroom scores with a leaderboard and today's picks.</span></div>
+    <div class="tile"><strong>Exams &amp; trends</span><span>Per-subject exams with totals, class averages and per-student trend lines.</span></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Private by design</h2>
+  <p>Markly stores everything in its own sandbox. Optional backup writes a JSON snapshot — plus student photos — into a folder <em>you</em> pick, typically inside your own iCloud Drive. No analytics, no ads, no account, no servers. See the <a href="privacy.html">privacy policy</a>.</p>
+</div>
+
+<div class="card">
+  <h2>Twelve languages</h2>
+  <p>English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Thai, Malay, French, German, Hindi, Arabic and Portuguese — following the system language.</p>
+</div>
+</main>
+
+<footer>
+  <p>Markly · © 2026 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:1132387609@qq.com">1132387609@qq.com</a></p>
+</footer>
+</body>
+</html>
